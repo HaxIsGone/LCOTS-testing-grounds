@@ -1,0 +1,8 @@
+	{ itemName = "crude umbral slayer", clientId = 20067, sell = 1000000},
+	{ itemName = "umbral slayer", clientId = 20068, sell = 1000000},
+	{ itemName = "gnome helmet", clientId = 27647, sell = 10000000},
+	{ itemName = "gnome shield", clientId = 27650, sell = 8000000},
+	{ itemName = "gnome sword", clientId = 27651, sell = 10000000},
+	{ itemName = "naga sword", clientId = 39155, sell = 50000},
+	{ itemName = "naga katar", clientId = 50160, sell = 50000},
+	{ itemName = "gnomish footwraps", clientId = 50290, sell = 1000000},
